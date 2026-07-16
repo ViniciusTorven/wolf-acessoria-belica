@@ -1,0 +1,12 @@
+COMO PUBLICAR NO GITHUB PAGES
+
+1. Extraia o arquivo ZIP.
+2. No GitHub, crie um repositório público.
+3. Clique em Add file > Upload files e envie TODOS os arquivos extraídos.
+4. Confirme o envio em Commit changes.
+5. Abra Settings > Pages.
+6. Em Source, escolha Deploy from a branch.
+7. Selecione a branch main, pasta /(root), e clique em Save.
+8. Aguarde alguns minutos. O GitHub mostrará o endereço público do site.
+
+Importante: envie os arquivos extraídos; não envie apenas o ZIP para dentro do repositório.
